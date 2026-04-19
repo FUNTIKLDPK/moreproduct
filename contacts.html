@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты и схема проезда — ООО «Морепродукт»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a href="index.html" class="logo header__logo">
+        <img src="img/logo.svg" alt="Морепродукт логотип" class="logo__img" width="60" height="60">
+        <span class="logo__text">ООО «Морепродукт»</span>
+      </a>
+      <nav class="nav header__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">О фирме</a></li>
+          <li class="nav__item"><a href="catalog.html" class="nav__link">Каталог</a></li>
+          <li class="nav__item"><a href="price.html" class="nav__link">Прайс-лист</a></li>
+          <li class="nav__item"><a href="certificates.html" class="nav__link">Сертификаты</a></li>
+          <li class="nav__item"><a href="recommendations.html" class="nav__link">Рекомендации</a></li>
+          <li class="nav__item"><a href="delivery.html" class="nav__link">Доставка</a></li>
+          <li class="nav__item"><a href="contacts.html" class="nav__link nav__link--active">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title">Контакты и схема проезда</h1>
+      </div>
+    </section>
+
+    <section class="contacts-page container">
+      <div class="contacts-page__grid">
+        <div class="contacts-page__info">
+          <h2 class="section-title">Свяжитесь с нами</h2>
+          
+          <div class="contact-block">
+            <h3>📞 Телефоны</h3>
+            <p><a href="tel:+74232000000">+7 (423) 200-00-00</a> — отдел продаж</p>
+            <p><a href="tel:+74232000001">+7 (423) 200-00-01</a> — бухгалтерия</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>📧 Электронная почта</h3>
+            <p><a href="mailto:info@moreproduct.ru">info@moreproduct.ru</a> — общие вопросы</p>
+            <p><a href="mailto:sales@moreproduct.ru">sales@moreproduct.ru</a> — заказы</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>🕒 Режим работы</h3>
+            <p>Офис: Пн–Пт 9:00–18:00, Сб 10:00–15:00</p>
+            <p>Склад: Пн–Сб 8:00–20:00</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>🏢 Адреса</h3>
+            <p><strong>Юридический и почтовый:</strong> 690000, г. Владивосток, ул. Светланская, д. 15, оф. 302</p>
+            <p><strong>Складской комплекс:</strong> 690012, г. Владивосток, ул. Фадеева, 47Б</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>🏦 Банковские реквизиты</h3>
+            <p>ООО «Морепродукт»<br>
+            ИНН 2536123456 / КПП 253601001<br>
+            ОГРН 1102536001234<br>
+            Р/с 40702810500000012345 в ПАО «Сбербанк» г. Владивосток<br>
+            БИК 040507803</p>
+          </div>
+        </div>
+
+        <!-- === КАРТЫ === -->
+        <div class="contacts-page__map">
+          <h2 class="section-title">Схема проезда к офису</h2>
+          <iframe 
+            src="https://yandex.ru/map-widget/v1/?um=constructor%3A5f8e8e8f8e8f8e8f8e8f8e8f8e8f8e8f&amp;source=constructor" 
+            width="100%" 
+            height="420" 
+            frameborder="0" 
+            style="border-radius: var(--radius); box-shadow: var(--shadow-md);">
+          </iframe>
+          <p class="contacts-page__map-caption">Остановка «Площадь Борцов Революции», автобусы № 15, 29, 63, 98д.</p>
+
+          <h2 class="section-title" style="margin-top: 50px;">Схема проезда к складу</h2>
+          <iframe 
+            src="https://yandex.ru/map-widget/v1/?um=constructor%3A6f8e8e8f8e8f8e8f8e8f8e8f8e8f8e&amp;source=constructor" 
+            width="100%" 
+            height="420" 
+            frameborder="0" 
+            style="border-radius: var(--radius); box-shadow: var(--shadow-md);">
+          </iframe>
+          <p class="contacts-page__map-caption">Въезд со стороны ул. Фадеева, ориентир — магазин «Рыбный мир».</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__col">
+        <div class="logo footer__logo">
+          <img src="img/logo.svg" alt="Морепродукт" class="logo__img" width="50" height="50">
+          <span class="logo__text logo__text--small">ООО «Морепродукт»</span>
+        </div>
+        <p class="footer__copy">© 2026 ООО «Морепродукт».<br>Все права защищены.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Информация</h4>
+        <ul class="footer__list">
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="#">Вакансии</a></li>
+          <li><a href="#">Партнёры</a></li>
+          <li><a href="news.html">Новости</a></li>
+          <li><a href="#">Карта сайта</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Покупателям</h4>
+        <ul class="footer__list">
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="price.html">Прайс-лист</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="certificates.html">Сертификаты</a></li>
+          <li><a href="faq.html">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Контакты</h4>
+        <ul class="footer__list">
+          <li><a href="tel:+74232000000">+7 (423) 200-00-00</a></li>
+          <li><a href="mailto:info@moreproduct.ru">info@moreproduct.ru</a></li>
+          <li>г. Владивосток, ул. Светланская, 15</li>
+        </ul>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram">📱</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="VK">📘</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
